@@ -5,8 +5,7 @@ Els socis connecten a ell mitjançant un túnel xifrat per la xarxa Guifi o per 
 
 # Barcelona
 
-* Adreces:
-  * 10.228.45.1
+* Adreça: 10.228.45.1
 
 * Protocols túnels:
   * [SSTP][] per clients Mikrotik
