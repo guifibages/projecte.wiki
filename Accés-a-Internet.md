@@ -10,15 +10,18 @@ Els socis connecten a ell mitjançant un túnel xifrat per la xarxa Guifi o per 
   * 2a00:1508:5100::1
   * 10.228.45.1
 
-Protocol túnels: [SSTP][] per clients Mikrotik. L2TP i OpenVPN disponibles per interoperabilitat.
+* Protocols túnels:
+  * [SSTP][] per clients Mikrotik
+  * L2TP
+  * OpenVPN
 
 # Cabrianes
 Equipameng a extingir
 
 MikroTik CCR1016-12G cedit per la Fundació Guifi.
 
-Adreça: 10.228.19.80
-Protocol túnels: [PPTP][]
+* Adreça: 10.228.19.80
+* Protocol túnels: [PPTP][]
 
 [SSTP]: http://wiki.mikrotik.com/wiki/Manual:Interface/SSTP#SSTP_Client
 [PPTP]: http://wiki.mikrotik.com/wiki/Manual:Interface/PPTP#PPTP_Client
