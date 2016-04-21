@@ -1,13 +1,15 @@
 # Descripció
 Router de sortida a Internet de l'associació. Té un bridge amb els [[rangs públics|Adreçament IP#públic]] de l'associació.
 
-Adreça: 10.228.45.1
-
-Els socis connecten a el mitjançant un túnel xifrat per la xarxa Guifi o per una VLAN els clients FTTH.
+Els socis connecten a ell mitjançant un túnel xifrat per la xarxa Guifi o per una VLAN els clients FTTH.
 
 # Barcelona
 
-Adreces: 5.10.206.1, 2a00:1508:5100::1, 10.228.45.1
+* Adreces:
+  * 5.10.206.1
+  * 2a00:1508:5100::1
+  * 10.228.45.1
+
 Protocol túnels: [SSTP][] per clients Mikrotik. L2TP i OpenVPN disponibles per interoperabilitat.
 
 # Cabrianes
