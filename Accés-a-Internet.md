@@ -6,8 +6,6 @@ Els socis connecten a ell mitjançant un túnel xifrat per la xarxa Guifi o per 
 # Barcelona
 
 * Adreces:
-  * 5.10.206.1
-  * 2a00:1508:5100::1
   * 10.228.45.1
 
 * Protocols túnels:
